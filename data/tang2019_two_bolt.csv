@@ -1,0 +1,22 @@
+group,name,a1_mm,e_mm,d_mm,b_mm,rep,capacity_kN,observed_mode_text
+15,ZJ28,28,80,8,30,1,35.96,shear-out between bolts
+15,ZJ28,28,80,8,30,2,35.35,shear-out between bolts
+15,ZJ28,28,80,8,30,3,39.79,shear-out between bolts
+16,ZJ32,32,80,8,30,1,35.92,shear-out between bolts
+16,ZJ32,32,80,8,30,2,37.81,shear-out between bolts
+16,ZJ32,32,80,8,30,3,41.95,shear-out between bolts
+17,ZJ36,36,80,8,30,1,42.61,shear-out between bolts
+17,ZJ36,36,80,8,30,2,37.5,shear-out between bolts
+17,ZJ36,36,80,8,30,3,42.69,shear-out between bolts
+18,ZJ40,40,80,8,30,1,47.18,splitting between bolts + some crushing
+18,ZJ40,40,80,8,30,2,42.34,splitting between bolts + some crushing
+18,ZJ40,40,80,8,30,3,43.92,splitting between bolts + some crushing
+19,ZJ44,44,80,8,30,1,48.37,splitting between bolts + some crushing
+19,ZJ44,44,80,8,30,2,41.33,splitting between bolts + some crushing
+19,ZJ44,44,80,8,30,3,43.35,splitting between bolts + some crushing
+20,ZJ60,60,80,8,30,1,42.52,splitting between bolts and at edge end
+20,ZJ60,60,80,8,30,2,41.99,splitting between bolts and at edge end
+20,ZJ60,60,80,8,30,3,47.18,splitting between bolts and at edge end
+21,ZJ80,80,80,8,30,1,47.71,splitting between bolts and at edge end
+21,ZJ80,80,80,8,30,2,50.52,splitting between bolts and at edge end
+21,ZJ80,80,80,8,30,3,44.45,splitting between bolts and at edge end

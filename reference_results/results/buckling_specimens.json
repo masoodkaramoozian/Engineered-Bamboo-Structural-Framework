@@ -1,0 +1,134 @@
+{
+ "rows": [
+  {
+   "specimen": "A600-1",
+   "group": "A600",
+   "N_meas_kN": 411.53,
+   "N_pred_kN": 527.6298728986052,
+   "err_pct": 28.211764123783254,
+   "mode": "Inelastic (Johnson, Eq. 8)"
+  },
+  {
+   "specimen": "A600-2",
+   "group": "A600",
+   "N_meas_kN": 586.94,
+   "N_pred_kN": 530.6274773886696,
+   "err_pct": -9.59425539430443,
+   "mode": "Inelastic (Johnson, Eq. 8)"
+  },
+  {
+   "specimen": "A600-3",
+   "group": "A600",
+   "N_meas_kN": 464.16,
+   "N_pred_kN": 532.9394120641903,
+   "err_pct": 14.818039482977907,
+   "mode": "Inelastic (Johnson, Eq. 8)"
+  },
+  {
+   "specimen": "A1100-1",
+   "group": "A1100",
+   "N_meas_kN": 447.83,
+   "N_pred_kN": 409.00807193450567,
+   "err_pct": -8.66889848056055,
+   "mode": "Inelastic (Johnson, Eq. 8)"
+  },
+  {
+   "specimen": "A1100-2",
+   "group": "A1100",
+   "N_meas_kN": 385.25,
+   "N_pred_kN": 407.2552094095439,
+   "err_pct": 5.711929762373491,
+   "mode": "Inelastic (Johnson, Eq. 8)"
+  },
+  {
+   "specimen": "A1100-3",
+   "group": "A1100",
+   "N_meas_kN": 495.08,
+   "N_pred_kN": 401.26528318948147,
+   "err_pct": -18.949405512345187,
+   "mode": "Inelastic (Johnson, Eq. 8)"
+  },
+  {
+   "specimen": "A1700-1",
+   "group": "A1700",
+   "N_meas_kN": 383.57,
+   "N_pred_kN": 197.70777022138077,
+   "err_pct": -48.455882831978315,
+   "mode": "Elastic (Euler, Eq. 7)"
+  },
+  {
+   "specimen": "A1700-2",
+   "group": "A1700",
+   "N_meas_kN": 373.56,
+   "N_pred_kN": 200.89401718494855,
+   "err_pct": -46.22175361790648,
+   "mode": "Elastic (Euler, Eq. 7)"
+  },
+  {
+   "specimen": "A1700-3",
+   "group": "A1700",
+   "N_meas_kN": 359.6,
+   "N_pred_kN": 201.16908886525655,
+   "err_pct": -44.05753924770397,
+   "mode": "Elastic (Euler, Eq. 7)"
+  },
+  {
+   "specimen": "A2300-1",
+   "group": "A2300",
+   "N_meas_kN": 301.33,
+   "N_pred_kN": 111.96773680847467,
+   "err_pct": -62.84215418030907,
+   "mode": "Elastic (Euler, Eq. 7)"
+  },
+  {
+   "specimen": "A2300-2",
+   "group": "A2300",
+   "N_meas_kN": 286.58,
+   "N_pred_kN": 103.7652015652635,
+   "err_pct": -63.79189002538087,
+   "mode": "Elastic (Euler, Eq. 7)"
+  },
+  {
+   "specimen": "A2300-3",
+   "group": "A2300",
+   "N_meas_kN": 299.46,
+   "N_pred_kN": 115.19865908747995,
+   "err_pct": -61.53120313648568,
+   "mode": "Elastic (Euler, Eq. 7)"
+  },
+  {
+   "specimen": "A3000-1",
+   "group": "A3000",
+   "N_meas_kN": 225.91,
+   "N_pred_kN": 65.9151975258077,
+   "err_pct": -70.82236398308721,
+   "mode": "Elastic (Euler, Eq. 7)"
+  },
+  {
+   "specimen": "A3000-2",
+   "group": "A3000",
+   "N_meas_kN": 212.83,
+   "N_pred_kN": 64.59762964673237,
+   "err_pct": -69.648249942803,
+   "mode": "Elastic (Euler, Eq. 7)"
+  }
+ ],
+ "strength_groups": {
+  "min": -18.949405512345187,
+  "max": 28.211764123783254,
+  "n": 6,
+  "n_over": 3
+ },
+ "slender_groups": {
+  "min": -70.82236398308721,
+  "max": -44.05753924770397,
+  "n": 8,
+  "n_over": 0
+ },
+ "all": {
+  "min": -70.82236398308721,
+  "max": 28.211764123783254,
+  "n": 14,
+  "n_over": 3
+ }
+}

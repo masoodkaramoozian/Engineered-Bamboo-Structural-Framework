@@ -1,0 +1,22 @@
+source,quantity,measured,predicted,err,pct,note
+Jiang 2024 (B_QB),E_b L1 outer sliver [retained band 0.1-0.9],25.6,19.866591846040816,-5.733408153959186,-22.396125601403067,
+Jiang 2024 (B_QB),E_b L7 inner sliver [retained band 0.1-0.9],3.8,8.14087756032653,4.34087756032653,114.2336200085929,
+Jiang 2024 (B_HB),E_b L1 outer sliver [retained band 0.1-0.9],23.3,19.866591846040816,-3.433408153959185,-14.73565731312955,
+Jiang 2024 (B_HB),E_b L7 inner sliver [retained band 0.1-0.9],4.2,8.14087756032653,3.9408775603265296,93.8304181030126,
+Jiang 2024 (B_QB),E_b L1 outer sliver [full wall 0-1],25.6,22.473469402295915,-3.126530597704086,-12.213010147281587,
+Jiang 2024 (B_QB),E_b L7 inner sliver [full wall 0-1],3.8,7.8163265451530615,4.016326545153062,105.69280381981741,
+Jiang 2024 (B_HB),E_b L1 outer sliver [full wall 0-1],23.3,22.473469402295915,-0.8265305977040853,-3.5473416210475763,
+Jiang 2024 (B_HB),E_b L7 inner sliver [full wall 0-1],4.2,7.8163265451530615,3.6163265451530613,86.10301297983479,
+Jiang 2024 (B_QB),E_b of whole 8 mm strip [model: strip 0.1-0.9],9.6,12.887000455999999,3.2870004559999995,34.23958808333333,
+Jiang 2024 (B_HB),E_b of whole 8 mm strip [model: strip 0.1-0.9],10.5,12.887000455999999,2.387000455999999,22.733337676190466,
+Jiang 2024,"air-dry density, mean of L1-L7 (kg/m3) [model: strip 0.1-0.9]",770.0,679.2000095999999,-90.79999040000007,-11.792206545454553,
+Dixon&Gibson 2014,"E*, innermost r/a<0.15 (GPa) [model: xi 0-0.15]",5.13,7.828250016031249,2.698250016031249,52.59746619943956,
+Dixon&Gibson 2014,"E*, mean of flexure specimens r/a>0.15 (GPa) [model: xi 0.15-1]",10.56,14.383250514781247,3.823250514781247,36.205023814216354,
+Dixon&Gibson 2014,"density, mean of flexure specimens r/a>0.15 (kg/m3) [model: xi 0.15-1]",630.0,710.7000108375,80.70001083750003,12.80952552976191,
+Dixon&Gibson 2014,"density, innermost r/a<0.15, mid of 500-650 (kg/m3) [model: xi 0-0.15]",575.0,572.7000003375,-2.2999996624999994,-0.39999994130434774,measured is range 500-650
+Dixon&Gibson 2014,E* of the densest specimens (GPa) [model: E(xi=1)],20.0,24.8,4.800000000000001,24.000000000000004,
+Dixon&Gibson 2014,dE/drho (GPa per kg/m3) [derived line through centroid and solid-wall extrapolation],0.03360919540229884,0.0475,0.013890804597701159,41.33036935704518,"slope is independent of Vf,i, Vf,o, n in the model"
+"Tang 2019 (E1, rho=617)",LBL modulus parallel to grain (GPa) [model: strip 0.1-0.9],8.115,12.887000455999999,4.772000455999999,58.80468830560689,
+"Tang 2019 (E1, rho=617)",LBL modulus (GPa) [model: Eq.2-3 line at rho = 617],8.115,9.9325,1.817499999999999,22.396796056685137,
+"Wang 2022 (E, density not reported)",LBL modulus parallel to grain (GPa) [model: strip 0.1-0.9],9.096,12.887000455999999,3.791000455999999,41.67766552330694,
+Dixon&Gibson 2014,average density of flexure specimens (kg/m3) vs model culm area-weighted density,630.0,696.6666712499999,66.66667124999992,10.582011309523798,"whole-culm average includes the inner layer, so not like-for-like"

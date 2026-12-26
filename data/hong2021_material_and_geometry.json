@@ -1,0 +1,10 @@
+{
+ "source": "Hong et al. (2021), Structures 33:678-692 (laminated bamboo lumber columns with a chamfered section; Lorenzo, UCL author-manuscript copy). Group means of Tables 1 and 5 were compared with the published values (source-verification audit); per-specimen values of Table 1 are available in the paper but only group means are stored here. Section area and inertia are calculated from the reported geometry, not printed in the paper.",
+ "section": "square 100 mm x 100 mm with four 10 mm chamfers (45 degree, 10 mm legs assumed; confirmed by the reported slenderness ratios: i = L/lambda = 28.39 mm for every group)",
+ "boundary": "two spherical hinges; effective length factor 1.0 used by the authors",
+ "prism_Xc_MPa": 59.63,
+ "prism_E1_MPa": 6323.7,
+ "density_kg_m3": 736,
+ "moisture_content_pct": 7.0,
+ "section_A_mm2": 9800.0
+}

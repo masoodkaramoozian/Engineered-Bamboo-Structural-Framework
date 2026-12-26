@@ -1,0 +1,73 @@
+source,specimen,group,config,d_mm,b_mm,e_mm,a1_mm,F_split_kN,F_emb_kN,pred_kN,meas_kN,err_kN,pct_err,gov_eq,pred_mode,obs_mode,mode_agreement
+Tang 2019,DJ30-1,1,single bolt,8,30,30,,2.1600000000000006,11.171155200000001,2.1600000000000006,19.38,-17.22,-88.85448916408669,Eq. 9,splitting/shear-out,longitudinal splitting,match
+Tang 2019,DJ30-2,1,single bolt,8,30,30,,2.1600000000000006,11.171155200000001,2.1600000000000006,16.7,-14.54,-87.06586826347306,Eq. 9,splitting/shear-out,shear-out,match
+Tang 2019,DJ30-3,1,single bolt,8,30,30,,2.1600000000000006,11.171155200000001,2.1600000000000006,17.6,-15.440000000000001,-87.72727272727273,Eq. 9,splitting/shear-out,shear-out,match
+Tang 2019,DJ34-1,2,single bolt,8,30,34,,2.4480000000000004,11.171155200000001,2.4480000000000004,22.0,-19.552,-88.87272727272727,Eq. 9,splitting/shear-out,longitudinal splitting,match
+Tang 2019,DJ34-2,2,single bolt,8,30,34,,2.4480000000000004,11.171155200000001,2.4480000000000004,17.87,-15.422,-86.30106323447117,Eq. 9,splitting/shear-out,shear-out,match
+Tang 2019,DJ34-3,2,single bolt,8,30,34,,2.4480000000000004,11.171155200000001,2.4480000000000004,23.88,-21.432,-89.74874371859296,Eq. 9,splitting/shear-out,longitudinal splitting,match
+Tang 2019,DJ38-1,3,single bolt,8,30,38,,2.7360000000000007,11.171155200000001,2.7360000000000007,26.0,-23.264,-89.47692307692309,Eq. 9,splitting/shear-out,longitudinal splitting,match
+Tang 2019,DJ38-2,3,single bolt,8,30,38,,2.7360000000000007,11.171155200000001,2.7360000000000007,22.0,-19.264,-87.56363636363636,Eq. 9,splitting/shear-out,longitudinal splitting,match
+Tang 2019,DJ38-3,3,single bolt,8,30,38,,2.7360000000000007,11.171155200000001,2.7360000000000007,25.57,-22.834,-89.29996089166993,Eq. 9,splitting/shear-out,longitudinal splitting,match
+Tang 2019,DJ40-1,4,single bolt,8,30,40,,2.8800000000000003,11.171155200000001,2.8800000000000003,23.42,-20.540000000000003,-87.70281810418447,Eq. 9,splitting/shear-out,longitudinal splitting,match
+Tang 2019,DJ40-2,4,single bolt,8,30,40,,2.8800000000000003,11.171155200000001,2.8800000000000003,26.6,-23.720000000000002,-89.17293233082708,Eq. 9,splitting/shear-out,longitudinal splitting,match
+Tang 2019,DJ40-3,4,single bolt,8,30,40,,2.8800000000000003,11.171155200000001,2.8800000000000003,27.23,-24.35,-89.42343004039662,Eq. 9,splitting/shear-out,longitudinal splitting,match
+Tang 2019,DJ44-1,5,single bolt,8,30,44,,3.1680000000000006,11.171155200000001,3.1680000000000006,24.96,-21.792,-87.30769230769232,Eq. 9,splitting/shear-out,longitudinal splitting,match
+Tang 2019,DJ44-2,5,single bolt,8,30,44,,3.1680000000000006,11.171155200000001,3.1680000000000006,25.09,-21.922,-87.37345555998407,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ44-3,5,single bolt,8,30,44,,3.1680000000000006,11.171155200000001,3.1680000000000006,27.41,-24.242,-88.44217438890917,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ46-1,6,single bolt,8,30,46,,3.3120000000000003,11.171155200000001,3.3120000000000003,23.65,-20.337999999999997,-85.99577167019027,Eq. 9,splitting/shear-out,longitudinal splitting,match
+Tang 2019,DJ46-2,6,single bolt,8,30,46,,3.3120000000000003,11.171155200000001,3.3120000000000003,27.71,-24.398,-88.04763623240707,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ46-3,6,single bolt,8,30,46,,3.3120000000000003,11.171155200000001,3.3120000000000003,26.41,-23.098,-87.45929572131767,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ50-1,7,single bolt,8,30,50,,3.600000000000001,11.171155200000001,3.600000000000001,25.8,-22.2,-86.04651162790698,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ50-2,7,single bolt,8,30,50,,3.600000000000001,11.171155200000001,3.600000000000001,26.79,-23.189999999999998,-86.56215005599104,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ50-3,7,single bolt,8,30,50,,3.600000000000001,11.171155200000001,3.600000000000001,26.79,-23.189999999999998,-86.56215005599104,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ80-1,8,single bolt,8,30,80,,5.760000000000001,11.171155200000001,5.760000000000001,24.08,-18.319999999999997,-76.0797342192691,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ80-2,8,single bolt,8,30,80,,5.760000000000001,11.171155200000001,5.760000000000001,27.84,-22.08,-79.3103448275862,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ80-3,8,single bolt,8,30,80,,5.760000000000001,11.171155200000001,5.760000000000001,29.08,-23.319999999999997,-80.19257221458045,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ100-1,9,single bolt,8,30,100,,7.200000000000002,11.171155200000001,7.200000000000002,26.88,-19.679999999999996,-73.2142857142857,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ100-2,9,single bolt,8,30,100,,7.200000000000002,11.171155200000001,7.200000000000002,30.0,-22.799999999999997,-75.99999999999999,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ100-3,9,single bolt,8,30,100,,7.200000000000002,11.171155200000001,7.200000000000002,27.6,-20.4,-73.91304347826086,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ80-B20-1,10,single bolt,8,20,80,,3.8400000000000003,7.4474368,3.8400000000000003,23.46,-19.62,-83.63171355498721,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ80-B20-2,10,single bolt,8,20,80,,3.8400000000000003,7.4474368,3.8400000000000003,23.03,-19.19,-83.32609639600521,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ80-B20-3,10,single bolt,8,20,80,,3.8400000000000003,7.4474368,3.8400000000000003,21.33,-17.49,-81.9971870604782,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ100-M10-1,11,single bolt,10,30,100,,7.200000000000002,13.660380000000004,7.200000000000002,29.18,-21.979999999999997,-75.32556545579162,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ100-M10-2,11,single bolt,10,30,100,,7.200000000000002,13.660380000000004,7.200000000000002,29.92,-22.72,-75.93582887700535,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ100-M10-3,11,single bolt,10,30,100,,7.200000000000002,13.660380000000004,7.200000000000002,29.49,-22.289999999999996,-75.5849440488301,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ100-M12-1,12,single bolt,12,30,100,,7.200000000000002,16.0281792,7.200000000000002,34.42,-27.22,-79.08192911098199,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ100-M12-2,12,single bolt,12,30,100,,7.200000000000002,16.0281792,7.200000000000002,34.38,-27.18,-79.05759162303664,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ100-M12-3,12,single bolt,12,30,100,,7.200000000000002,16.0281792,7.200000000000002,34.15,-26.949999999999996,-78.91654465592971,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ100-M14-1,13,single bolt,14,30,100,,7.200000000000002,18.274552800000002,7.200000000000002,35.6,-28.4,-79.7752808988764,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ100-M14-2,13,single bolt,14,30,100,,7.200000000000002,18.274552800000002,7.200000000000002,36.62,-29.419999999999995,-80.33861277990168,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ100-M14-3,13,single bolt,14,30,100,,7.200000000000002,18.274552800000002,7.200000000000002,34.99,-27.79,-79.42269219777079,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ100-M16-1,14,single bolt,16,30,100,,7.200000000000002,20.3995008,7.200000000000002,38.52,-31.32,-81.30841121495327,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ100-M16-2,14,single bolt,16,30,100,,7.200000000000002,20.3995008,7.200000000000002,42.08,-34.879999999999995,-82.88973384030417,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,DJ100-M16-3,14,single bolt,16,30,100,,7.200000000000002,20.3995008,7.200000000000002,40.52,-33.32,-82.2309970384995,Eq. 9,splitting/shear-out,crushing + splitting,partial
+Tang 2019,ZJ28-1,15,"two bolts, one row",8,30,80,28,5.760000000000001,15.01606897745343,5.760000000000001,35.96,-30.2,-83.98220244716352,Eq. 9,splitting/shear-out,shear-out between bolts,match
+Tang 2019,ZJ28-2,15,"two bolts, one row",8,30,80,28,5.760000000000001,15.01606897745343,5.760000000000001,35.35,-29.59,-83.7057991513437,Eq. 9,splitting/shear-out,shear-out between bolts,match
+Tang 2019,ZJ28-3,15,"two bolts, one row",8,30,80,28,5.760000000000001,15.01606897745343,5.760000000000001,39.79,-34.03,-85.52400100527771,Eq. 9,splitting/shear-out,shear-out between bolts,match
+Tang 2019,ZJ32-1,16,"two bolts, one row",8,30,80,32,5.760000000000001,15.525809078625052,5.760000000000001,35.92,-30.16,-83.96436525612472,Eq. 9,splitting/shear-out,shear-out between bolts,match
+Tang 2019,ZJ32-2,16,"two bolts, one row",8,30,80,32,5.760000000000001,15.525809078625052,5.760000000000001,37.81,-32.050000000000004,-84.76593493784713,Eq. 9,splitting/shear-out,shear-out between bolts,match
+Tang 2019,ZJ32-3,16,"two bolts, one row",8,30,80,32,5.760000000000001,15.525809078625052,5.760000000000001,41.95,-36.190000000000005,-86.26936829559,Eq. 9,splitting/shear-out,shear-out between bolts,match
+Tang 2019,ZJ36-1,17,"two bolts, one row",8,30,80,36,5.760000000000001,15.989775711363361,5.760000000000001,42.61,-36.85,-86.48204646796526,Eq. 9,splitting/shear-out,shear-out between bolts,match
+Tang 2019,ZJ36-2,17,"two bolts, one row",8,30,80,36,5.760000000000001,15.989775711363361,5.760000000000001,37.5,-31.74,-84.64,Eq. 9,splitting/shear-out,shear-out between bolts,match
+Tang 2019,ZJ36-3,17,"two bolts, one row",8,30,80,36,5.760000000000001,15.989775711363361,5.760000000000001,42.69,-36.93,-86.50737877723121,Eq. 9,splitting/shear-out,shear-out between bolts,match
+Tang 2019,ZJ40-1,18,"two bolts, one row",8,30,80,40,5.760000000000001,16.416544361402753,5.760000000000001,47.18,-41.42,-87.79143704959729,Eq. 9,splitting/shear-out,splitting between bolts + some crushing,partial
+Tang 2019,ZJ40-2,18,"two bolts, one row",8,30,80,40,5.760000000000001,16.416544361402753,5.760000000000001,42.34,-36.580000000000005,-86.39584317430327,Eq. 9,splitting/shear-out,splitting between bolts + some crushing,partial
+Tang 2019,ZJ40-3,18,"two bolts, one row",8,30,80,40,5.760000000000001,16.416544361402753,5.760000000000001,43.92,-38.160000000000004,-86.88524590163935,Eq. 9,splitting/shear-out,splitting between bolts + some crushing,partial
+Tang 2019,ZJ44-1,19,"two bolts, one row",8,30,80,44,5.760000000000001,16.81240780797462,5.760000000000001,48.37,-42.61,-88.09179243332645,Eq. 9,splitting/shear-out,splitting between bolts + some crushing,partial
+Tang 2019,ZJ44-2,19,"two bolts, one row",8,30,80,44,5.760000000000001,16.81240780797462,5.760000000000001,41.33,-35.57,-86.06339220904913,Eq. 9,splitting/shear-out,splitting between bolts + some crushing,partial
+Tang 2019,ZJ44-3,19,"two bolts, one row",8,30,80,44,5.760000000000001,16.81240780797462,5.760000000000001,43.35,-37.59,-86.7128027681661,Eq. 9,splitting/shear-out,splitting between bolts + some crushing,partial
+Tang 2019,ZJ60-1,20,"two bolts, one row",8,30,80,60,5.760000000000001,18.16789282872269,5.760000000000001,42.52,-36.760000000000005,-86.45343367826905,Eq. 9,splitting/shear-out,splitting between bolts and at edge end,match
+Tang 2019,ZJ60-2,20,"two bolts, one row",8,30,80,60,5.760000000000001,18.16789282872269,5.760000000000001,41.99,-36.230000000000004,-86.28244820195285,Eq. 9,splitting/shear-out,splitting between bolts and at edge end,match
+Tang 2019,ZJ60-3,20,"two bolts, one row",8,30,80,60,5.760000000000001,18.16789282872269,5.760000000000001,47.18,-41.42,-87.79143704959729,Eq. 9,splitting/shear-out,splitting between bolts and at edge end,match
+Tang 2019,ZJ80-1,21,"two bolts, one row",8,30,80,80,5.760000000000001,19.522671358337952,5.760000000000001,47.71,-41.95,-87.9270593167051,Eq. 9,splitting/shear-out,splitting between bolts and at edge end,match
+Tang 2019,ZJ80-2,21,"two bolts, one row",8,30,80,80,5.760000000000001,19.522671358337952,5.760000000000001,50.52,-44.760000000000005,-88.59857482185275,Eq. 9,splitting/shear-out,splitting between bolts and at edge end,match
+Tang 2019,ZJ80-3,21,"two bolts, one row",8,30,80,80,5.760000000000001,19.522671358337952,5.760000000000001,44.45,-38.690000000000005,-87.04161979752531,Eq. 9,splitting/shear-out,splitting between bolts and at edge end,match
+"Wang 2022 (group mean, n=5)",ZCBSBT30,ZCBSBT30,"single bolt, perpendicular to grain",12,30,48,,4.170240000000001,n/e,4.170240000000001,16.32,-12.14976,-74.44705882352942,Eq. 9 only,splitting/shear-out (Eq. 10 not evaluable),splitting,match
+"Wang 2022 (group mean, n=5)",ZCBSBT40,ZCBSBT40,"single bolt, perpendicular to grain",12,40,48,,5.560320000000001,n/e,5.560320000000001,23.87,-18.30968,-76.70582320904902,Eq. 9 only,splitting/shear-out (Eq. 10 not evaluable),splitting,match
+"Wang 2022 (group mean, n=5)",ZCBSBS,ZCBSBS,"single bolt, perpendicular to grain",12,50,48,,6.9504,n/e,6.9504,27.05,-20.099600000000002,-74.30536044362293,Eq. 9 only,splitting/shear-out (Eq. 10 not evaluable),splitting,match
+"Wang 2022 (group mean, n=5)",ZCBSBT60,ZCBSBT60,"single bolt, perpendicular to grain",12,60,48,,8.340480000000001,n/e,8.340480000000001,31.11,-22.76952,-73.1903567984571,Eq. 9 only,splitting/shear-out (Eq. 10 not evaluable),splitting (bolts slightly bent),match
+"Wang 2022 (group mean, n=5)",ZCBSBT70,ZCBSBT70,"single bolt, perpendicular to grain",12,70,48,,9.73056,n/e,9.73056,35.47,-25.73944,-72.56678883563575,Eq. 9 only,splitting/shear-out (Eq. 10 not evaluable),splitting (bolts slightly bent),match
+"Wang 2022 (group mean, n=5)",ZCBSBE2D,ZCBSBE2D,"single bolt, perpendicular to grain",12,50,24,,3.4752,n/e,3.4752,9.87,-6.394799999999999,-64.790273556231,Eq. 9 only,splitting/shear-out (Eq. 10 not evaluable),splitting,match
+"Wang 2022 (group mean, n=5)",ZCBSBE3D,ZCBSBE3D,"single bolt, perpendicular to grain",12,50,36,,5.2128000000000005,n/e,5.2128000000000005,18.13,-12.917199999999998,-71.24765581908439,Eq. 9 only,splitting/shear-out (Eq. 10 not evaluable),splitting,match
+"Wang 2022 (group mean, n=5)",ZCBSBE5D,ZCBSBE5D,"single bolt, perpendicular to grain",12,50,60,,8.688,n/e,8.688,36.24,-27.552,-76.02649006622515,Eq. 9 only,splitting/shear-out (Eq. 10 not evaluable),splitting,match
+"Wang 2022 (group mean, n=5)",ZCBSBE6D,ZCBSBE6D,"single bolt, perpendicular to grain",12,50,72,,10.425600000000001,n/e,10.425600000000001,48.64,-38.2144,-78.5657894736842,Eq. 9 only,splitting/shear-out (Eq. 10 not evaluable),bearing (pin-groove crushing),mismatch

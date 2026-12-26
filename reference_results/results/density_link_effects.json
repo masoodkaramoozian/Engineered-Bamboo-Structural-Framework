@@ -1,0 +1,458 @@
+{
+ "table": [
+  {
+   "quantity": "GLB density",
+   "unit": "kg/m3",
+   "v1_reported_original": 700.0,
+   "reported_revised_conn": 700.0,
+   "linked_revised_conn": 679.2000095999999,
+   "change_pct_vs_v1": -2.9714272000000097,
+   "note": "reported -> calculated (Eq. 3, strip band 0.1-0.9)"
+  },
+  {
+   "quantity": "GLB modulus E",
+   "unit": "MPa",
+   "v1_reported_original": 11500.0,
+   "reported_revised_conn": 11500.0,
+   "linked_revised_conn": 12887.000456,
+   "change_pct_vs_v1": 12.06087353043479,
+   "note": "reported -> calculated (Eq. 5a); measured laminated bamboo moduli in Table V4 are LOWER than both"
+  },
+  {
+   "quantity": "LVB density",
+   "unit": "kg/m3",
+   "v1_reported_original": 800.0,
+   "reported_revised_conn": 800.0,
+   "linked_revised_conn": 679.2000095999999,
+   "change_pct_vs_v1": -15.099998800000014,
+   "note": "reported -> calculated (Eq. 3, strip band 0.1-0.9)"
+  },
+  {
+   "quantity": "LVB modulus E",
+   "unit": "MPa",
+   "v1_reported_original": 13000.0,
+   "reported_revised_conn": 13000.0,
+   "linked_revised_conn": 12887.000456,
+   "change_pct_vs_v1": -0.8692272615384633,
+   "note": "reported -> calculated (Eq. 5a); measured laminated bamboo moduli in Table V4 are LOWER than both"
+  },
+  {
+   "quantity": "PSB density",
+   "unit": "kg/m3",
+   "v1_reported_original": 1100.0,
+   "reported_revised_conn": 1100.0,
+   "linked_revised_conn": 1100.0,
+   "change_pct_vs_v1": 0.0,
+   "note": "reported in both (not derivable from the gradation)"
+  },
+  {
+   "quantity": "GL24h density",
+   "unit": "kg/m3",
+   "v1_reported_original": 450.0,
+   "reported_revised_conn": 450.0,
+   "linked_revised_conn": 450.0,
+   "change_pct_vs_v1": 0.0,
+   "note": "reported in both (not derivable from the gradation)"
+  },
+  {
+   "quantity": "Truss top chord TC6 buckling capacity",
+   "unit": "kN",
+   "v1_reported_original": 598.8127221971287,
+   "reported_revised_conn": 598.8127221971287,
+   "linked_revised_conn": 663.5151298559831,
+   "change_pct_vs_v1": 10.805115733255,
+   "note": ""
+  },
+  {
+   "quantity": "Truss top chord TC6 reserve R",
+   "unit": "-",
+   "v1_reported_original": 7.2323077042676465,
+   "reported_revised_conn": 7.2323077042676465,
+   "linked_revised_conn": 8.013766921898883,
+   "change_pct_vs_v1": 10.805115733255,
+   "note": ""
+  },
+  {
+   "quantity": "Portal column reserve R",
+   "unit": "-",
+   "v1_reported_original": 9.621712701489633,
+   "reported_revised_conn": 9.621712701489633,
+   "linked_revised_conn": 10.72922366354749,
+   "change_pct_vs_v1": 11.510538678694825,
+   "note": ""
+  },
+  {
+   "quantity": "Portal ULS column axial force (self-weight from density)",
+   "unit": "kN",
+   "v1_reported_original": 206.31359999999998,
+   "reported_revised_conn": 206.31359999999998,
+   "linked_revised_conn": 205.21994695518225,
+   "change_pct_vs_v1": -0.5300925604602602,
+   "note": ""
+  },
+  {
+   "quantity": "Deflection span/ratio, floor beam 250x800",
+   "unit": "L/x",
+   "v1_reported_original": 340.7407407407407,
+   "reported_revised_conn": 340.7407407407407,
+   "linked_revised_conn": 381.83705054814806,
+   "change_pct_vs_v1": 12.060873530434769,
+   "note": "higher = stiffer = LESS conservative"
+  },
+  {
+   "quantity": "Deflection span/ratio, roof beam 200x600",
+   "unit": "L/x",
+   "v1_reported_original": 306.6666666666667,
+   "reported_revised_conn": 306.6666666666667,
+   "linked_revised_conn": 343.6533454933333,
+   "change_pct_vs_v1": 12.060873530434769,
+   "note": "higher = stiffer = LESS conservative"
+  },
+  {
+   "quantity": "Grid shell sigma_form",
+   "unit": "",
+   "v1_reported_original": 11.555555555555555,
+   "reported_revised_conn": 11.555555555555555,
+   "linked_revised_conn": 11.455111516444445,
+   "change_pct_vs_v1": -0.8692272615384522,
+   "note": ""
+  },
+  {
+   "quantity": "Grid shell My_kNm",
+   "unit": "",
+   "v1_reported_original": 0.18413816891241766,
+   "reported_revised_conn": 0.18413816891241766,
+   "linked_revised_conn": 0.18595646385582756,
+   "change_pct_vs_v1": 0.9874622703969438,
+   "note": ""
+  },
+  {
+   "quantity": "Grid shell Mu_kNm",
+   "unit": "",
+   "v1_reported_original": 0.27529905375739144,
+   "reported_revised_conn": 0.27529905375739144,
+   "linked_revised_conn": 0.2756140477468413,
+   "change_pct_vs_v1": 0.11441884203766683,
+   "note": ""
+  },
+  {
+   "quantity": "Grid shell reserve",
+   "unit": "",
+   "v1_reported_original": 0.4950678361982246,
+   "reported_revised_conn": 0.4950678361982246,
+   "linked_revised_conn": 0.4821428738316158,
+   "change_pct_vs_v1": -2.610745724437169,
+   "note": ""
+  },
+  {
+   "quantity": "Truss joint D2 capacity",
+   "unit": "kN",
+   "v1_reported_original": 26.88,
+   "reported_revised_conn": 129.32066371585648,
+   "linked_revised_conn": 129.32066371585648,
+   "change_pct_vs_v1": 381.1036596572042,
+   "note": "governing: Splitting (Eq. 9) -> Bolt yield (Johansen, Eq. 10r)"
+  },
+  {
+   "quantity": "Truss joint D2 reserve R",
+   "unit": "-",
+   "v1_reported_original": 1.119229701657303,
+   "reported_revised_conn": 5.384655054643693,
+   "linked_revised_conn": 5.384655054643693,
+   "change_pct_vs_v1": 381.1036596572042,
+   "note": "PSB density is reported in both modes, so linking cannot change it"
+  },
+  {
+   "quantity": "Truss joint D2 reserve R, f_h frozen at calibration density",
+   "unit": "-",
+   "v1_reported_original": 1.119229701657303,
+   "reported_revised_conn": 4.03277624939777,
+   "linked_revised_conn": 4.03277624939777,
+   "change_pct_vs_v1": 260.3171219836486,
+   "note": "conservative bound: no density scaling of f_h"
+  },
+  {
+   "quantity": "Truss joint V2 capacity",
+   "unit": "kN",
+   "v1_reported_original": 88.90986857786976,
+   "reported_revised_conn": 129.32066371585648,
+   "linked_revised_conn": 129.32066371585648,
+   "change_pct_vs_v1": 45.45141701856619,
+   "note": "governing: Embedment/Johansen (Eq. 10) -> Bolt yield (Johansen, Eq. 10r)"
+  },
+  {
+   "quantity": "Truss joint V2 reserve R",
+   "unit": "-",
+   "v1_reported_original": 4.818963066551171,
+   "reported_revised_conn": 7.009250065900029,
+   "linked_revised_conn": 7.009250065900029,
+   "change_pct_vs_v1": 45.45141701856619,
+   "note": "PSB density is reported in both modes, so linking cannot change it"
+  },
+  {
+   "quantity": "Truss joint V2 reserve R, f_h frozen at calibration density",
+   "unit": "-",
+   "v1_reported_original": 4.818963066551171,
+   "reported_revised_conn": 5.249498232477182,
+   "linked_revised_conn": 5.249498232477182,
+   "change_pct_vs_v1": 8.934186877554474,
+   "note": "conservative bound: no density scaling of f_h"
+  },
+  {
+   "quantity": "GLB reference joint (120 mm, 2xM12, tension end) capacity",
+   "unit": "kN",
+   "v1_reported_original": 24.192000000000004,
+   "reported_revised_conn": 103.1622016964139,
+   "linked_revised_conn": 101.61794874008245,
+   "change_pct_vs_v1": 320.047737847563,
+   "note": "original Splitting (Eq. 9); revised Bolt yield (Johansen, Eq. 10r)"
+  },
+  {
+   "quantity": "GLB charring rate, central",
+   "unit": "mm/min",
+   "v1_reported_original": 0.8030167681215159,
+   "reported_revised_conn": 0.8030167681215159,
+   "linked_revised_conn": 0.8384190837031227,
+   "change_pct_vs_v1": 4.408664549362129,
+   "note": ""
+  },
+  {
+   "quantity": "GLB charring rate, lower bound",
+   "unit": "mm/min",
+   "v1_reported_original": 0.6083117971663498,
+   "reported_revised_conn": 0.6083117971663498,
+   "linked_revised_conn": 0.7208362558987016,
+   "change_pct_vs_v1": 18.497826156999665,
+   "note": "range: assumed 650-850 -> calculated P5-P95 of strip density"
+  },
+  {
+   "quantity": "GLB charring rate, upper bound",
+   "unit": "mm/min",
+   "v1_reported_original": 0.8928040620860538,
+   "reported_revised_conn": 0.8928040620860538,
+   "linked_revised_conn": 0.9304829732304757,
+   "change_pct_vs_v1": 4.220288946309725,
+   "note": ""
+  },
+  {
+   "quantity": "Residual moment ratio 120x200, 60 min, one-sided, upper beta",
+   "unit": "-",
+   "v1_reported_original": 0.4860303664471371,
+   "reported_revised_conn": 0.4860303664471371,
+   "linked_revised_conn": 0.4703972292120189,
+   "change_pct_vs_v1": -3.2164939300801,
+   "note": ""
+  },
+  {
+   "quantity": "Residual moment ratio 200x400, 60 min, one-sided, upper beta",
+   "unit": "-",
+   "v1_reported_original": 0.7200869822988761,
+   "reported_revised_conn": 0.7200869822988761,
+   "linked_revised_conn": 0.7105268613184333,
+   "change_pct_vs_v1": -1.327634190792082,
+   "note": ""
+  },
+  {
+   "quantity": "Stored biogenic CO2, bamboo, 12 m truss roof",
+   "unit": "kg/m2",
+   "v1_reported_original": 25.383326940145576,
+   "reported_revised_conn": 25.383326940145576,
+   "linked_revised_conn": 24.8418585438966,
+   "change_pct_vs_v1": -2.133165591436348,
+   "note": ""
+  },
+  {
+   "quantity": "Stored biogenic CO2, equal-stiffness glulam, 12 m truss roof",
+   "unit": "kg/m2",
+   "v1_reported_original": 17.03551047110664,
+   "reported_revised_conn": 17.03551047110664,
+   "linked_revised_conn": 18.50849938484592,
+   "change_pct_vs_v1": 8.646579251250298,
+   "note": "glulam volume scales with E_bamboo/E_GL24h"
+  },
+  {
+   "quantity": "Fossil GWP A1-A4, glulam, 12 m truss roof",
+   "unit": "kg CO2e/m2",
+   "v1_reported_original": 4.171961748026116,
+   "reported_revised_conn": 4.171961748026116,
+   "linked_revised_conn": 4.532693726901042,
+   "change_pct_vs_v1": 8.646579251250298,
+   "note": ""
+  },
+  {
+   "quantity": "Stored biogenic CO2, bamboo, 18 m grid shell",
+   "unit": "kg/m2",
+   "v1_reported_original": 6.266666666666668,
+   "reported_revised_conn": 6.266666666666668,
+   "linked_revised_conn": 5.320400075199999,
+   "change_pct_vs_v1": -15.099998800000037,
+   "note": ""
+  },
+  {
+   "quantity": "Stored biogenic CO2, equal-stiffness glulam, 18 m grid shell",
+   "unit": "kg/m2",
+   "v1_reported_original": 4.1543478260869575,
+   "reported_revised_conn": 4.1543478260869575,
+   "linked_revised_conn": 4.118237102243479,
+   "change_pct_vs_v1": -0.8692272615384633,
+   "note": "glulam volume scales with E_bamboo/E_GL24h"
+  },
+  {
+   "quantity": "Fossil GWP A1-A4, glulam, 18 m grid shell",
+   "unit": "kg CO2e/m2",
+   "v1_reported_original": 1.0173913043478262,
+   "reported_revised_conn": 1.0173913043478262,
+   "linked_revised_conn": 1.0085478617739132,
+   "change_pct_vs_v1": -0.8692272615384633,
+   "note": ""
+  },
+  {
+   "quantity": "Stored biogenic CO2, bamboo, Two-storey portal frame",
+   "unit": "kg/m2",
+   "v1_reported_original": 57.02666666666667,
+   "reported_revised_conn": 57.02666666666667,
+   "linked_revised_conn": 55.332160782079995,
+   "change_pct_vs_v1": -2.9714272000000097,
+   "note": ""
+  },
+  {
+   "quantity": "Stored biogenic CO2, equal-stiffness glulam, Two-storey portal frame",
+   "unit": "kg/m2",
+   "v1_reported_original": 38.220000000000006,
+   "reported_revised_conn": 38.220000000000006,
+   "linked_revised_conn": 42.829665863332174,
+   "change_pct_vs_v1": 12.060873530434769,
+   "note": "glulam volume scales with E_bamboo/E_GL24h"
+  },
+  {
+   "quantity": "Fossil GWP A1-A4, glulam, Two-storey portal frame",
+   "unit": "kg CO2e/m2",
+   "v1_reported_original": 9.360000000000001,
+   "reported_revised_conn": 9.360000000000001,
+   "linked_revised_conn": 10.488897762448698,
+   "change_pct_vs_v1": 12.06087353043479,
+   "note": ""
+  },
+  {
+   "quantity": "Monte Carlo mean of N_topchord",
+   "unit": "",
+   "v1_reported_original": 612.0817542313777,
+   "reported_revised_conn": 612.0817542313777,
+   "linked_revised_conn": 670.1738479249098,
+   "change_pct_vs_v1": 9.490904326413286,
+   "note": ""
+  },
+  {
+   "quantity": "Monte Carlo CoV of N_topchord",
+   "unit": "",
+   "v1_reported_original": 0.16116336198637074,
+   "reported_revised_conn": 0.16116336198637074,
+   "linked_revised_conn": 0.1428119634440911,
+   "change_pct_vs_v1": -11.386830304415941,
+   "note": ""
+  },
+  {
+   "quantity": "Monte Carlo mean of rho_strip",
+   "unit": "",
+   "v1_reported_original": 692.3179907003184,
+   "reported_revised_conn": 692.3179907003184,
+   "linked_revised_conn": 692.3179907003184,
+   "change_pct_vs_v1": 0.0,
+   "note": ""
+  },
+  {
+   "quantity": "Monte Carlo CoV of rho_strip",
+   "unit": "",
+   "v1_reported_original": 0.053766936939615116,
+   "reported_revised_conn": 0.053766936939615116,
+   "linked_revised_conn": 0.053766936939615116,
+   "change_pct_vs_v1": 0.0,
+   "note": ""
+  },
+  {
+   "quantity": "Monte Carlo mean of beta_1side",
+   "unit": "",
+   "v1_reported_original": 0.8199086849580182,
+   "reported_revised_conn": 0.8199086849580182,
+   "linked_revised_conn": 0.8199086849580182,
+   "change_pct_vs_v1": 0.0,
+   "note": ""
+  },
+  {
+   "quantity": "Monte Carlo CoV of beta_1side",
+   "unit": "",
+   "v1_reported_original": 0.07716605058026661,
+   "reported_revised_conn": 0.07716605058026661,
+   "linked_revised_conn": 0.07716605058026661,
+   "change_pct_vs_v1": 0.0,
+   "note": ""
+  },
+  {
+   "quantity": "Monte Carlo mean of F_bearing_refjoint",
+   "unit": "",
+   "v1_reported_original": 243.2854943027016,
+   "reported_revised_conn": 243.2854943027016,
+   "linked_revised_conn": 243.2854943027016,
+   "change_pct_vs_v1": 0.0,
+   "note": ""
+  },
+  {
+   "quantity": "Monte Carlo CoV of F_bearing_refjoint",
+   "unit": "",
+   "v1_reported_original": 0.053766936939615116,
+   "reported_revised_conn": 0.053766936939615116,
+   "linked_revised_conn": 0.053766936939615116,
+   "change_pct_vs_v1": 0.0,
+   "note": ""
+  },
+  {
+   "quantity": "Monte Carlo mean of stored_CO2_per_m3",
+   "unit": "",
+   "v1_reported_original": 1084.6315187638322,
+   "reported_revised_conn": 1084.6315187638322,
+   "linked_revised_conn": 1084.6315187638322,
+   "change_pct_vs_v1": 0.0,
+   "note": ""
+  },
+  {
+   "quantity": "Monte Carlo CoV of stored_CO2_per_m3",
+   "unit": "",
+   "v1_reported_original": 0.05376693693961511,
+   "reported_revised_conn": 0.05376693693961511,
+   "linked_revised_conn": 0.05376693693961511,
+   "change_pct_vs_v1": 0.0,
+   "note": ""
+  }
+ ],
+ "vfo_propagation": {
+  "Vf_o=0.5": {
+   "rho": 654.9333408000001,
+   "E_strip_MPa": 11734.333688,
+   "beta": 0.8832011894334886,
+   "F_B_refjoint_kN": 230.14826090344798,
+   "stored_kgCO2_m3": 1026.0622339200002
+  },
+  "Vf_o=0.6": {
+   "rho": 679.2000095999999,
+   "E_strip_MPa": 12887.000456,
+   "beta": 0.8384190837031227,
+   "F_B_refjoint_kN": 238.6757419069619,
+   "stored_kgCO2_m3": 1064.0800150399996
+  },
+  "Vf_o=0.7": {
+   "rho": 703.4666783999999,
+   "E_strip_MPa": 14039.667223999999,
+   "beta": 0.7973629755934873,
+   "F_B_refjoint_kN": 247.20322291047592,
+   "stored_kgCO2_m3": 1102.0977961599995
+  }
+ },
+ "extra": {
+  "note_adhesive": "Illustration only: adding the adhesive mass fraction to the calculated strip dry mass would give the density below; the framework does not model adhesive or pressing.",
+  "rho_strip": 679.2000095999999,
+  "rho_with_adhesive_uplift": 722.5532017021276,
+  "resin_fraction": 0.06,
+  "rho_reported_GLB": 700.0,
+  "rho_reported_LVB": 800.0
+ }
+}

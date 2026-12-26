@@ -1,0 +1,10 @@
+group,b_mm,e_mm,group_mean_kN,observed_mode_text,n_specimens
+ZCBSBT30,30,48,16.32,splitting,5
+ZCBSBT40,40,48,23.87,splitting,5
+ZCBSBS,50,48,27.05,splitting,5
+ZCBSBT60,60,48,31.11,splitting (bolts slightly bent),5
+ZCBSBT70,70,48,35.47,splitting (bolts slightly bent),5
+ZCBSBE2D,50,24,9.87,splitting,5
+ZCBSBE3D,50,36,18.13,splitting,5
+ZCBSBE5D,50,60,36.24,splitting,5
+ZCBSBE6D,50,72,48.64,bearing (pin-groove crushing),5

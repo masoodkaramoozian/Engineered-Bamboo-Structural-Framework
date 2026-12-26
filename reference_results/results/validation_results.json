@@ -1,0 +1,513 @@
+{
+ "fire_xu2020": {
+  "n": 12,
+  "mean_err": -0.36666666666666564,
+  "mae": 2.266666666666668,
+  "max_err": -6.0,
+  "mean_pct": 0.7476842642236531,
+  "mape": 5.31608162683573,
+  "max_pct": 12.643678160919558,
+  "min_pct": -9.25925925925926,
+  "max_pct_signed": 12.643678160919558,
+  "beta609": 0.98
+ },
+ "fire_chen_depth": {
+  "n": 7,
+  "mean_err": -2.5901712149473504,
+  "mae": 2.959473280048378,
+  "max_err": -10.098052563857626,
+  "mean_pct": -14.680378864239199,
+  "mape": 16.34840987192225,
+  "max_pct": -40.55442796729971,
+  "min_pct": -40.55442796729971,
+  "max_pct_signed": 5.838108526890678
+ },
+ "fire_chen_depth_LB": {
+  "n": 4,
+  "mean_err": -0.9087733442290493,
+  "mae": 1.5550519581558473,
+  "max_err": -3.363825302384896,
+  "mean_pct": -4.183678070716491,
+  "mape": 7.102732334161829,
+  "max_pct": -11.441582661173117,
+  "min_pct": -11.441582661173117,
+  "max_pct_signed": 5.838108526890678
+ },
+ "fire_chen_depth_SB": {
+  "n": 3,
+  "mean_err": -4.832035042571752,
+  "mae": 4.832035042571752,
+  "max_err": -10.098052563857626,
+  "mean_pct": -28.675979922269477,
+  "mape": 28.675979922269477,
+  "max_pct": -40.55442796729971,
+  "min_pct": -40.55442796729971,
+  "max_pct_signed": -19.115041332555347
+ },
+ "fire_chen_load": {
+  "n": 5,
+  "mean_err": 3.0743248069010414,
+  "mae": 4.43783433908653,
+  "max_err": 10.975420210642302,
+  "mean_pct": 16.245930582988017,
+  "mape": 19.242654829549533,
+  "max_pct": 66.9232939673311,
+  "min_pct": -7.491810616403787,
+  "max_pct_signed": 66.9232939673311
+ },
+ "fire_chen_time": {
+  "n": 2,
+  "mean_err": 3.451286957836821,
+  "mae": 3.451286957836821,
+  "max_err": 6.046062653713605,
+  "mean_pct": 32.17692977302265,
+  "mape": 32.17692977302265,
+  "max_pct": 60.460626537136044,
+  "min_pct": 3.893233008909259,
+  "max_pct_signed": 60.460626537136044
+ },
+ "regression_test": {
+  "F_split": 26880.0,
+  "F_emb": 88909.86857786975,
+  "code_F_split": 26880.0,
+  "code_F_emb": 88909.86857786975,
+  "passed": true
+ },
+ "conn_tang_single": {
+  "n": 42,
+  "mean_err": -22.817095238095238,
+  "mae": 22.817095238095238,
+  "max_err": -34.879999999999995,
+  "mean_pct": -83.39380504799965,
+  "mape": 83.39380504799965,
+  "max_pct": -89.74874371859296,
+  "min_pct": -89.74874371859296,
+  "max_pct_signed": -73.2142857142857
+ },
+ "conn_tang_double": {
+  "n": 21,
+  "mean_err": -36.64190476190476,
+  "mae": 36.64190476190476,
+  "max_err": -44.760000000000005,
+  "mean_pct": -86.27981822573939,
+  "mape": 86.27981822573939,
+  "max_pct": -88.59857482185275,
+  "min_pct": -88.59857482185275,
+  "max_pct_signed": -83.7057991513437
+ },
+ "conn_tang_all": {
+  "n": 63,
+  "mean_err": -27.42536507936508,
+  "mae": 27.42536507936508,
+  "max_err": -44.760000000000005,
+  "mean_pct": -84.35580944057956,
+  "mape": 84.35580944057956,
+  "max_pct": -89.74874371859296,
+  "min_pct": -89.74874371859296,
+  "max_pct_signed": -73.2142857142857
+ },
+ "conn_wang": {
+  "n": 9,
+  "mean_err": -20.46071111111111,
+  "mae": 20.46071111111111,
+  "max_err": -38.2144,
+  "mean_pct": -73.53839966950211,
+  "mape": 73.53839966950211,
+  "max_pct": -78.5657894736842,
+  "min_pct": -78.5657894736842,
+  "max_pct_signed": -64.790273556231
+ },
+ "conn_all": {
+  "n": 72,
+  "mean_err": -26.554783333333333,
+  "mae": 26.554783333333333,
+  "max_err": -44.760000000000005,
+  "mean_pct": -83.00363321919488,
+  "mape": 83.00363321919488,
+  "max_pct": -89.74874371859296,
+  "min_pct": -89.74874371859296,
+  "max_pct_signed": -64.790273556231
+ },
+ "conn_tang_embedment_only": {
+  "n": 63,
+  "mean_err": -18.49309762584699,
+  "mae": 18.49309762584699,
+  "max_err": -31.55759219202538,
+  "mean_pct": -56.12345509592639,
+  "mape": 56.12345509592639,
+  "max_pct": -68.25474509803922,
+  "min_pct": -68.25474509803922,
+  "max_pct_signed": -33.10685508982035
+ },
+ "conn_sensitivity": {
+  "ft90=3.0": {
+   "n": 63,
+   "mean_err": -27.42536507936508,
+   "mae": 27.42536507936508,
+   "max_err": -44.760000000000005,
+   "mean_pct": -84.35580944057956,
+   "mape": 84.35580944057956,
+   "max_pct": -89.74874371859296,
+   "min_pct": -89.74874371859296,
+   "max_pct_signed": -73.2142857142857
+  },
+  "ft90=3.62": {
+   "n": 63,
+   "mean_err": -26.379986031746032,
+   "mae": 26.379986031746032,
+   "max_err": -43.5696,
+   "mean_pct": -81.122676724966,
+   "mape": 81.122676724966,
+   "max_pct": -87.63015075376883,
+   "min_pct": -87.63015075376883,
+   "max_pct_signed": -67.67857142857142
+  },
+  "ft90=4.0": {
+   "n": 63,
+   "mean_err": -25.73926984126984,
+   "mae": 25.73926984126984,
+   "max_err": -42.84,
+   "mean_pct": -79.14107925410609,
+   "mape": 79.14107925410609,
+   "max_pct": -86.33165829145729,
+   "min_pct": -86.33165829145729,
+   "max_pct_signed": -64.28571428571429
+  },
+  "fu=400 (embedment capacity max change %)": 0.0
+ },
+ "trend_tang_edge": {
+  "spearman": 1.0,
+  "spearman_meas": 0.7746497907067694
+ },
+ "trend_tang_diameter": {
+  "meas_slope_kN_per_mm": 1.5316666666666672,
+  "pred_slope_kN_per_mm": 1.3994379695585816e-16
+ },
+ "trend_wang_edge_slope": {
+  "meas": 0.7335833333333339,
+  "pred": 0.14480000000000007
+ },
+ "trend_wang_thick_slope": {
+  "meas": 0.4553999999999999,
+  "pred": 0.13900799999999996
+ },
+ "tang_thickness_ratio_20_30": {
+  "meas": 0.8374074074074074,
+  "pred": 0.6666666666666666
+ },
+ "jiang_layers_retained band 0.1-0.9": {
+  "E_layers_GPa": [
+   19.866591846040816,
+   16.795571437877552,
+   14.171244907265306,
+   11.993612254204082,
+   10.262673478693875,
+   8.978428580734693,
+   8.14087756032653
+  ],
+  "ratio_L1_L7_model": 2.4403501586681484,
+  "ratio_L1_L7_meas_QB": 6.736842105263158,
+  "ratio_L1_L7_meas_HB": 5.5476190476190474
+ },
+ "jiang_layers_full wall 0-1": {
+  "E_layers_GPa": [
+   22.473469402295915,
+   18.2857143002551,
+   14.795918381887756,
+   12.004081647193876,
+   9.91020409617347,
+   8.51428572882653,
+   7.8163265451530615
+  ],
+  "ratio_L1_L7_model": 2.8751958189658557,
+  "ratio_L1_L7_meas_QB": 6.736842105263158,
+  "ratio_L1_L7_meas_HB": 5.5476190476190474
+ },
+ "slopes": {
+  "dixon": 0.03360919540229884,
+  "model": 0.0475
+ },
+ "E_rho_line": {
+  "450.0": {
+   "model": 2.0,
+   "dixon": 4.510344827586209
+  },
+  "570.0": {
+   "model": 7.7,
+   "dixon": 8.543448275862069
+  },
+  "617.0": {
+   "model": 9.9325,
+   "dixon": 10.123080459770115
+  },
+  "630.0": {
+   "model": 10.55,
+   "dixon": 10.56
+  },
+  "930.0": {
+   "model": 24.8,
+   "dixon": 20.642758620689655
+  }
+ },
+ "gradient_rows": [
+  {
+   "source": "Jiang 2024 (B_QB)",
+   "quantity": "E_b L1 outer sliver [retained band 0.1-0.9]",
+   "measured": 25.6,
+   "predicted": 19.866591846040816,
+   "err": -5.733408153959186,
+   "pct": -22.396125601403067,
+   "note": ""
+  },
+  {
+   "source": "Jiang 2024 (B_QB)",
+   "quantity": "E_b L7 inner sliver [retained band 0.1-0.9]",
+   "measured": 3.8,
+   "predicted": 8.14087756032653,
+   "err": 4.34087756032653,
+   "pct": 114.2336200085929,
+   "note": ""
+  },
+  {
+   "source": "Jiang 2024 (B_HB)",
+   "quantity": "E_b L1 outer sliver [retained band 0.1-0.9]",
+   "measured": 23.3,
+   "predicted": 19.866591846040816,
+   "err": -3.433408153959185,
+   "pct": -14.73565731312955,
+   "note": ""
+  },
+  {
+   "source": "Jiang 2024 (B_HB)",
+   "quantity": "E_b L7 inner sliver [retained band 0.1-0.9]",
+   "measured": 4.2,
+   "predicted": 8.14087756032653,
+   "err": 3.9408775603265296,
+   "pct": 93.8304181030126,
+   "note": ""
+  },
+  {
+   "source": "Jiang 2024 (B_QB)",
+   "quantity": "E_b L1 outer sliver [full wall 0-1]",
+   "measured": 25.6,
+   "predicted": 22.473469402295915,
+   "err": -3.126530597704086,
+   "pct": -12.213010147281587,
+   "note": ""
+  },
+  {
+   "source": "Jiang 2024 (B_QB)",
+   "quantity": "E_b L7 inner sliver [full wall 0-1]",
+   "measured": 3.8,
+   "predicted": 7.8163265451530615,
+   "err": 4.016326545153062,
+   "pct": 105.69280381981741,
+   "note": ""
+  },
+  {
+   "source": "Jiang 2024 (B_HB)",
+   "quantity": "E_b L1 outer sliver [full wall 0-1]",
+   "measured": 23.3,
+   "predicted": 22.473469402295915,
+   "err": -0.8265305977040853,
+   "pct": -3.5473416210475763,
+   "note": ""
+  },
+  {
+   "source": "Jiang 2024 (B_HB)",
+   "quantity": "E_b L7 inner sliver [full wall 0-1]",
+   "measured": 4.2,
+   "predicted": 7.8163265451530615,
+   "err": 3.6163265451530613,
+   "pct": 86.10301297983479,
+   "note": ""
+  },
+  {
+   "source": "Jiang 2024 (B_QB)",
+   "quantity": "E_b of whole 8 mm strip [model: strip 0.1-0.9]",
+   "measured": 9.6,
+   "predicted": 12.887000455999999,
+   "err": 3.2870004559999995,
+   "pct": 34.23958808333333,
+   "note": ""
+  },
+  {
+   "source": "Jiang 2024 (B_HB)",
+   "quantity": "E_b of whole 8 mm strip [model: strip 0.1-0.9]",
+   "measured": 10.5,
+   "predicted": 12.887000455999999,
+   "err": 2.387000455999999,
+   "pct": 22.733337676190466,
+   "note": ""
+  },
+  {
+   "source": "Jiang 2024",
+   "quantity": "air-dry density, mean of L1-L7 (kg/m3) [model: strip 0.1-0.9]",
+   "measured": 770.0,
+   "predicted": 679.2000095999999,
+   "err": -90.79999040000007,
+   "pct": -11.792206545454553,
+   "note": ""
+  },
+  {
+   "source": "Dixon&Gibson 2014",
+   "quantity": "E*, innermost r/a<0.15 (GPa) [model: xi 0-0.15]",
+   "measured": 5.13,
+   "predicted": 7.828250016031249,
+   "err": 2.698250016031249,
+   "pct": 52.59746619943956,
+   "note": ""
+  },
+  {
+   "source": "Dixon&Gibson 2014",
+   "quantity": "E*, mean of flexure specimens r/a>0.15 (GPa) [model: xi 0.15-1]",
+   "measured": 10.56,
+   "predicted": 14.383250514781247,
+   "err": 3.823250514781247,
+   "pct": 36.205023814216354,
+   "note": ""
+  },
+  {
+   "source": "Dixon&Gibson 2014",
+   "quantity": "density, mean of flexure specimens r/a>0.15 (kg/m3) [model: xi 0.15-1]",
+   "measured": 630.0,
+   "predicted": 710.7000108375,
+   "err": 80.70001083750003,
+   "pct": 12.80952552976191,
+   "note": ""
+  },
+  {
+   "source": "Dixon&Gibson 2014",
+   "quantity": "density, innermost r/a<0.15, mid of 500-650 (kg/m3) [model: xi 0-0.15]",
+   "measured": 575.0,
+   "predicted": 572.7000003375,
+   "err": -2.2999996624999994,
+   "pct": -0.39999994130434774,
+   "note": "measured is range 500-650"
+  },
+  {
+   "source": "Dixon&Gibson 2014",
+   "quantity": "E* of the densest specimens (GPa) [model: E(xi=1)]",
+   "measured": 20.0,
+   "predicted": 24.8,
+   "err": 4.800000000000001,
+   "pct": 24.000000000000004,
+   "note": ""
+  },
+  {
+   "source": "Dixon&Gibson 2014",
+   "quantity": "dE/drho (GPa per kg/m3) [derived line through centroid and solid-wall extrapolation]",
+   "measured": 0.03360919540229884,
+   "predicted": 0.0475,
+   "err": 0.013890804597701159,
+   "pct": 41.33036935704518,
+   "note": "slope is independent of Vf,i, Vf,o, n in the model"
+  },
+  {
+   "source": "Tang 2019 (E1, rho=617)",
+   "quantity": "LBL modulus parallel to grain (GPa) [model: strip 0.1-0.9]",
+   "measured": 8.115,
+   "predicted": 12.887000455999999,
+   "err": 4.772000455999999,
+   "pct": 58.80468830560689,
+   "note": ""
+  },
+  {
+   "source": "Tang 2019 (E1, rho=617)",
+   "quantity": "LBL modulus (GPa) [model: Eq.2-3 line at rho = 617]",
+   "measured": 8.115,
+   "predicted": 9.9325,
+   "err": 1.817499999999999,
+   "pct": 22.396796056685137,
+   "note": ""
+  },
+  {
+   "source": "Wang 2022 (E, density not reported)",
+   "quantity": "LBL modulus parallel to grain (GPa) [model: strip 0.1-0.9]",
+   "measured": 9.096,
+   "predicted": 12.887000455999999,
+   "err": 3.791000455999999,
+   "pct": 41.67766552330694,
+   "note": ""
+  },
+  {
+   "source": "Dixon&Gibson 2014",
+   "quantity": "average density of flexure specimens (kg/m3) vs model culm area-weighted density",
+   "measured": 630.0,
+   "predicted": 696.6666712499999,
+   "err": 66.66667124999992,
+   "pct": 10.582011309523798,
+   "note": "whole-culm average includes the inner layer, so not like-for-like"
+  }
+ ],
+ "fire_sens_furnace_duration": {
+  "depth": {
+   "n": 7,
+   "mean_err": -6.127088860158958,
+   "mae": 6.127088860158958,
+   "max_err": -12.565043803214689,
+   "mean_pct": -37.3563880984905,
+   "mape": 37.3563880984905,
+   "max_pct": -50.90564697796892,
+   "min_pct": -50.90564697796892,
+   "max_pct_signed": -13.761541200311305
+  },
+  "load": {
+   "n": 5,
+   "mean_err": 15.036202272908909,
+   "mae": 15.036202272908909,
+   "max_err": 28.283371431558166,
+   "mean_pct": 42.319183004168885,
+   "mape": 42.319183004168885,
+   "max_pct": 89.18370536250661,
+   "min_pct": 9.884266534801565,
+   "max_pct_signed": 89.18370536250661
+  },
+  "time": {
+   "n": 2,
+   "mean_err": 3.451286957836821,
+   "mae": 3.451286957836821,
+   "max_err": 6.046062653713605,
+   "mean_pct": 32.17692977302265,
+   "mape": 32.17692977302265,
+   "max_pct": 60.460626537136044,
+   "min_pct": 3.893233008909259,
+   "max_pct_signed": 60.460626537136044
+  }
+ },
+ "fire_sens_chen_design_rates": {
+  "depth": {
+   "n": 7,
+   "mean_err": -0.41999999999999915,
+   "mae": 1.5942857142857143,
+   "max_err": -3.8999999999999986,
+   "mean_pct": 0.14604708061127436,
+   "mape": 8.457211024402394,
+   "max_pct": -15.662650602409634,
+   "min_pct": -15.662650602409634,
+   "max_pct_signed": 14.754098360655734
+  },
+  "load": {
+   "n": 5,
+   "mean_err": -1.566535060570987,
+   "mae": 2.8826113074845687,
+   "max_err": -8.757017421875005,
+   "mean_pct": -1.9721458589443708,
+   "mape": 9.21933507335641,
+   "max_pct": -19.246192135989023,
+   "min_pct": -19.246192135989023,
+   "max_pct_signed": 16.932682926829287
+  },
+  "time": {
+   "n": 2,
+   "mean_err": 2.837121833117928,
+   "mae": 2.837121833117928,
+   "max_err": 5.633646621998867,
+   "mean_pct": 28.260499119623862,
+   "mape": 28.260499119623862,
+   "max_pct": 56.33646621998868,
+   "min_pct": 0.18453201925904172,
+   "max_pct_signed": 56.33646621998868
+  }
+ }
+}

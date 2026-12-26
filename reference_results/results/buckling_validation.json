@@ -1,0 +1,190 @@
+{
+ "source": "Hong et al. (2021), Structures 33:678-692 (laminated bamboo lumber columns with a chamfered section; Lorenzo, UCL author-manuscript copy). Group means of Tables 1 and 5 were compared with the published values (source-verification audit); per-specimen values of Table 1 are available in the paper but only group means are stored here. Section area and inertia are calculated from the reported geometry, not printed in the paper.",
+ "section": {
+  "A_mm2": 9800.0,
+  "I_mm4": 7896666.666666666,
+  "r_g_mm": 28.386305024169136
+ },
+ "inputs": {
+  "fc": 59.63,
+  "E1_prism": 6323.7
+ },
+ "rows": [
+  {
+   "group": "A600",
+   "L_mm": 600.0,
+   "lam_reported": 21.14,
+   "lam_calc": 21.136953171225986,
+   "N_meas_kN": 487.5,
+   "n_spec": 3,
+   "N_pred_SA": 511.0087260020235,
+   "err_pct_SA": 4.8223027696458365,
+   "mode_SA": "Inelastic (Johnson, Eq. 8)",
+   "lam_c_SA": 42.18203794215807,
+   "N_pred_SB": 530.4838869577181,
+   "err_pct_SB": 8.817207581070384,
+   "mode_SB": "Inelastic (Johnson, Eq. 8)",
+   "lam_c_SB": 49.21735637517021,
+   "N_pred_SB_phi1": 538.5674039140605,
+   "err_pct_SB_phi1": 10.475364905448314,
+   "K_implied_SB": 1.340753900036931,
+   "N_Euler_pinned_phi1_kN": 1863.77618648694,
+   "meas_over_Euler": 0.261565741388131
+  },
+  {
+   "group": "A1100",
+   "L_mm": 1100.0,
+   "lam_reported": 38.75,
+   "lam_calc": 38.751080813914314,
+   "N_meas_kN": 442.7,
+   "n_spec": 3,
+   "N_pred_SA": 337.78516239569,
+   "err_pct_SA": -23.698856472624797,
+   "mode_SA": "Inelastic (Johnson, Eq. 8)",
+   "lam_c_SA": 42.18203794215807,
+   "N_pred_SB": 405.89696756800095,
+   "err_pct_SB": -8.313312046984201,
+   "mode_SB": "Inelastic (Johnson, Eq. 8)",
+   "lam_c_SB": 49.5818921752456,
+   "N_pred_SB_phi1": 432.6685224328009,
+   "err_pct_SB_phi1": -2.265976410029158,
+   "K_implied_SB": 0.8909511850300385,
+   "N_Euler_pinned_phi1_kN": 562.7564959293131,
+   "meas_over_Euler": 0.7866635093548645
+  },
+  {
+   "group": "A1700",
+   "L_mm": 1700.0,
+   "lam_reported": 59.89,
+   "lam_calc": 59.8880339851403,
+   "N_meas_kN": 372.2,
+   "n_spec": 3,
+   "N_pred_SA": 144.95589873031253,
+   "err_pct_SA": -61.054299105235756,
+   "mode_SA": "Elastic (Euler, Eq. 7)",
+   "lam_c_SA": 42.18203794215807,
+   "N_pred_SB": 199.93126630387053,
+   "err_pct_SB": -46.2839155551127,
+   "mode_SB": "Elastic (Euler, Eq. 7)",
+   "lam_c_SB": 49.53931189185652,
+   "N_pred_SB_phi1": 235.21325447514178,
+   "err_pct_SB_phi1": -36.80460653542671,
+   "K_implied_SB": 0.7048968193768832,
+   "N_Euler_pinned_phi1_kN": 235.21325447514178,
+   "meas_over_Euler": 1.5823938188795201
+  },
+  {
+   "group": "A2300",
+   "L_mm": 2300.0,
+   "lam_reported": 81.02,
+   "lam_calc": 81.02498715636628,
+   "N_meas_kN": 295.8,
+   "n_spec": 3,
+   "N_pred_SA": 79.19140781296849,
+   "err_pct_SA": -73.22805685836089,
+   "mode_SA": "Elastic (Euler, Eq. 7)",
+   "lam_c_SA": 42.18203794215807,
+   "N_pred_SB": 110.31470680526265,
+   "err_pct_SB": -62.706319538450764,
+   "mode_SB": "Elastic (Euler, Eq. 7)",
+   "lam_c_SB": 49.78577060447183,
+   "N_pred_SB_phi1": 129.78200800619135,
+   "err_pct_SB_phi1": -56.12508180994207,
+   "K_implied_SB": 0.6106388308187984,
+   "N_Euler_pinned_phi1_kN": 129.78200800619135,
+   "meas_over_Euler": 2.279206529042829
+  },
+  {
+   "group": "A3000",
+   "L_mm": 3000.0,
+   "lam_reported": 105.68,
+   "lam_calc": 105.68476585612994,
+   "N_meas_kN": 219.4,
+   "n_spec": 2,
+   "N_pred_SA": 46.546949703400344,
+   "err_pct_SA": -78.7844349574292,
+   "mode_SA": "Elastic (Euler, Eq. 7)",
+   "lam_c_SA": 42.18203794215807,
+   "N_pred_SB": 65.26009394347416,
+   "err_pct_SB": -70.25519874955599,
+   "mode_SB": "Elastic (Euler, Eq. 7)",
+   "lam_c_SB": 49.946584154729315,
+   "N_pred_SB_phi1": 76.7765811099696,
+   "err_pct_SB_phi1": -65.00611617594822,
+   "K_implied_SB": 0.545387946790576,
+   "N_Euler_pinned_phi1_kN": 76.77658110996963,
+   "meas_over_Euler": 2.857642224075414
+  }
+ ],
+ "summary": {
+  "SA": {
+   "all": {
+    "n_groups": 5,
+    "mean_pct": -46.38866892480096,
+    "mape": 48.31759003265929,
+    "max_abs_pct": 78.7844349574292,
+    "unconservative": 1
+   },
+   "strength_governed_A600_A1100": {
+    "n_groups": 2,
+    "mean_pct": -9.43827685148948,
+    "mape": 14.260579621135317,
+    "max_abs_pct": 23.698856472624797,
+    "unconservative": 1
+   },
+   "slender_A1700_A3000": {
+    "n_groups": 3,
+    "mean_pct": -71.02226364034195,
+    "mape": 71.02226364034195,
+    "max_abs_pct": 78.7844349574292,
+    "unconservative": 0
+   }
+  },
+  "SB": {
+   "all": {
+    "n_groups": 5,
+    "mean_pct": -35.748307661806656,
+    "mape": 39.27519069423481,
+    "max_abs_pct": 70.25519874955599,
+    "unconservative": 1
+   },
+   "strength_governed_A600_A1100": {
+    "n_groups": 2,
+    "mean_pct": 0.25194776704309163,
+    "mape": 8.565259814027293,
+    "max_abs_pct": 8.817207581070384,
+    "unconservative": 1
+   },
+   "slender_A1700_A3000": {
+    "n_groups": 3,
+    "mean_pct": -59.748477947706476,
+    "mape": 59.748477947706476,
+    "max_abs_pct": 70.25519874955599,
+    "unconservative": 0
+   }
+  },
+  "SB_phi1": {
+   "all": {
+    "n_groups": 5,
+    "mean_pct": -29.945283205179567,
+    "mape": 34.13542916735889,
+    "max_abs_pct": 65.00611617594822,
+    "unconservative": 1
+   },
+   "strength_governed_A600_A1100": {
+    "n_groups": 2,
+    "mean_pct": 4.1046942477095785,
+    "mape": 6.370670657738736,
+    "max_abs_pct": 10.475364905448314,
+    "unconservative": 1
+   },
+   "slender_A1700_A3000": {
+    "n_groups": 3,
+    "mean_pct": -52.64526817377233,
+    "mape": 52.64526817377233,
+    "max_abs_pct": 65.00611617594822,
+    "unconservative": 0
+   }
+  }
+ }
+}

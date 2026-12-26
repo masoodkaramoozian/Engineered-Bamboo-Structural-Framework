@@ -1,0 +1,6 @@
+group,length_mm,slenderness_reported,n_specimens_reported,ultimate_load_mean_kN,compressive_stress_mean_MPa,E_column_mean_MPa,failure_mode_reported
+A600,600,21.14,3,487.5,49.8,8609,compression failure
+A1100,1100,38.75,3,442.7,45.2,8737,buckling with compression-failure features
+A1700,1700,59.89,3,372.2,38.0,8722,buckling
+A2300,2300,81.02,3,295.8,30.2,8809,buckling
+A3000,3000,105.68,2,219.4,22.4,8866,buckling (third specimen test terminated)

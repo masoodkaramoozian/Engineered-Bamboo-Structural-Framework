@@ -1,0 +1,38 @@
+{
+ "parameters": {
+  "f_v": 10.317945040501247,
+  "k_h": 0.17990096625332141,
+  "alpha": 0.4049096963882812
+ },
+ "rho_calibration": 617.0,
+ "d_ref": 8.0,
+ "split": {
+  "C": [
+   1,
+   2,
+   4,
+   5,
+   7,
+   9,
+   11,
+   12,
+   14
+  ],
+  "H": [
+   3,
+   6,
+   8,
+   10,
+   13
+  ]
+ },
+ "data_hashes": {
+  "hong2021_chamfered_LBL_columns.csv": "2e3f7e81cea8e013",
+  "hong2021_per_specimen.csv": "987cd9325cb8f094",
+  "tang2019_single_bolt.csv": "6714e0e042eca809",
+  "tang2019_two_bolt.csv": "6f5a76949bc29514",
+  "wang2022_groups.csv": "10f4ea65a8020953",
+  "split_single": "d4d6e7840274b19e"
+ },
+ "note": "calibrated on Tang et al. (2019) single-bolt groups 1,2,4,5,7,9,11,12,14 only"
+}

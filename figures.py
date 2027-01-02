@@ -92,7 +92,7 @@ def fig2():
         box(1.5 + i*24.8, 40, 22.2, 16, t, bd, "#f6f5f1")
         if i < 3: arrow(24.4 + i*24.8, 48, 25.6 + i*24.8, 48)
     mods = [("Stability", "Eqs. (6)–(8)\ninput: E_L, f_c", C1),
-            ("Connections", "Eqs. (9r)–(10r)\ninput: ρ → f_h (assumed)", C1),
+            ("Connections", "Eqs. (9)–(10)\ninput: ρ → f_h (assumed)", C1),
             ("Fire", "Eqs. (11)–(12)\ninput: ρ → β", C2),
             ("Moisture", "Eqs. (13)–(14)\ninput: D_m (product)", C3),
             ("Carbon", "Eqs. (15)–(16)\ninput: ρ, V → m_bio", C3)]
@@ -317,7 +317,7 @@ def fig11():
             if st in sets:
                 xs.append(np.mean([float(x["meas"]) for x in rr])); ys.append(float(rr[0][key]))
         a.plot(xs, ys, mk, ms=4.5, mfc=col if fill else "white", mec=col, mew=1.0, ls="none", label=lab)
-    pt(("C", "H", "X", "E"), "#9a9a92", "x", "original Eqs. (9)–(10), all groups", key="orig_pred")
+    pt(("C", "H", "X", "E"), "#9a9a92", "x", "original Eqs. (S1)–(S2), all groups", key="orig_pred")
     pt(("C",), C1, "o", "revised, calibration C (in-sample)")
     pt(("H",), C2, "s", "revised, hold-out H")
     pt(("X",), C3, "^", "revised, two bolts X (no refit)")
@@ -332,9 +332,9 @@ def fig11():
     b = ax[0, 1]
     ee = np.linspace(25, 105, 200)
     FS = [2*par["f_v"]*30*e_/1e3 for e_ in ee]; FB = [fw.cm.capacities(par, 30, e_, 8, fw.cm.RHO_TANG)["F_B"]/1e3 for e_ in ee]
-    b.plot(ee, FS, color=C2, lw=1.0, ls=(0, (3, 2)), label="F_S, Eq. (9r)"); b.plot(ee, FB, color=C1, lw=1.0, ls=(0, (3, 2)), label="F_B, Eq. (10r)")
+    b.plot(ee, FS, color=C2, lw=1.0, ls=(0, (3, 2)), label="F_S, Eq. (9)"); b.plot(ee, FB, color=C1, lw=1.0, ls=(0, (3, 2)), label="F_B, Eq. (10)")
     b.plot(ee, np.minimum(FS, FB), color=INK, lw=1.6, label="revised: min(F_S, F_B)")
-    b.plot(ee, [0.8*3.0*30*e_/1e3 for e_ in ee], color="#9a9a92", lw=1.2, label="original Eq. (9)")
+    b.plot(ee, [0.8*3.0*30*e_/1e3 for e_ in ee], color="#9a9a92", lw=1.2, label="original Eq. (S1)")
     for g in CV["group_table"]:
         if g["config"] == "single bolt" and g["d"] == 8 and g["b"] == 30:
             b.plot(g["e"], g["meas_mean"], "o" if g["set"] == "C" else "s", ms=4.5, mfc=C1 if g["set"] == "C" else "white", mec=C1 if g["set"] == "C" else C2, mew=1.0)
@@ -344,7 +344,7 @@ def fig11():
     c = ax[1, 0]
     dd = np.linspace(7, 17, 100)
     c.plot(dd, [fw.cm.capacities(par, 30, 100, d_, fw.cm.RHO_TANG)["F"]/1e3 for d_ in dd], color=INK, label="revised")
-    c.plot(dd, [0.8*3.0*30*100/1e3]*len(dd), color="#9a9a92", label="original Eq. (9)")
+    c.plot(dd, [0.8*3.0*30*100/1e3]*len(dd), color="#9a9a92", label="original Eq. (S1)")
     for g in CV["group_table"]:
         if g["config"] == "single bolt" and g["e"] == 100 and g["b"] == 30:
             c.plot(g["d"], g["meas_mean"], "o" if g["set"] == "C" else "s", ms=4.5, mfc=C1 if g["set"] == "C" else "white", mec=C1 if g["set"] == "C" else C2, mew=1.0)
@@ -356,7 +356,7 @@ def fig11():
     gt = [g for g in CV["group_table"] if g["config"].startswith("two")]
     d.plot([g["a1"] for g in gt], [g["meas_mean"] for g in gt], "^", ms=5, mfc=C3, mec="white", mew=1.0, label="measured (group mean)")
     d.plot([g["a1"] for g in gt], [g["rev_pred"] for g in gt], color=INK, label="revised, n_ef (EN 1995-1-1), no refit")
-    d.plot([g["a1"] for g in gt], [g["orig_pred"] for g in gt], color="#9a9a92", label="original Eqs. (9)–(10)")
+    d.plot([g["a1"] for g in gt], [g["orig_pred"] for g in gt], color="#9a9a92", label="original Eqs. (S1)–(S2)")
     d.set_xlabel("Bolt spacing a₁  (mm), 2 × M8, e = 80 mm"); d.set_ylabel("Capacity  (kN)"); d.set_ylim(0, 55); d.legend(loc="lower right", fontsize=6.0); tag(d, "(d)")
     fig.tight_layout(); save(fig, "Fig11")
 

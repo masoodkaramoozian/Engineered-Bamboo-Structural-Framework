@@ -1,0 +1,33 @@
+quantity,loading,layer,value,unit,error_bar_half_width_as_plotted,digitization_uncertainty,data_class,source_figure,note
+bending MOE,B_QB,L1,25.52,GPa,4.32,+/-0.10 GPa,DIGITIZED_ESTIMATE,"Fig. 5f (axis 0-32 GPa, ticks every 8)",error bar meaning (SD?) not stated in the text
+bending MOE,B_HB,L1,23.31,GPa,2.77,+/-0.10 GPa,DIGITIZED_ESTIMATE,"Fig. 5f (axis 0-32 GPa, ticks every 8)",error bar meaning (SD?) not stated in the text
+air-dry density,-,L1,1021.2,kg/m3,39.2,+/-5 kg/m3,DIGITIZED_ESTIMATE,"Fig. 4a (axis in g/cm3, ticks 0.60-1.05; converted x1000)",likely rounded to 0.01 g/cm3 in the source plot
+vascular-bundle area fraction,-,L1,0.5673,fraction,not extracted (inset images overlap caps),+/-0.003,DIGITIZED_ESTIMATE (printed in Fig. 4b: 56.7%),Fig. 4c (axis 0-60 %),L1-L7 agree with the values printed in Fig. 4b within 0.3 percentage points
+bending MOE,B_QB,L2,19.54,GPa,3.35,+/-0.10 GPa,DIGITIZED_ESTIMATE,"Fig. 5f (axis 0-32 GPa, ticks every 8)",error bar meaning (SD?) not stated in the text
+bending MOE,B_HB,L2,18.77,GPa,2.71,+/-0.10 GPa,DIGITIZED_ESTIMATE,"Fig. 5f (axis 0-32 GPa, ticks every 8)",error bar meaning (SD?) not stated in the text
+air-dry density,-,L2,834.2,kg/m3,50.8,+/-5 kg/m3,DIGITIZED_ESTIMATE,"Fig. 4a (axis in g/cm3, ticks 0.60-1.05; converted x1000)",likely rounded to 0.01 g/cm3 in the source plot
+vascular-bundle area fraction,-,L2,0.4798,fraction,not extracted (inset images overlap caps),+/-0.003,DIGITIZED_ESTIMATE (printed in Fig. 4b: 48.2%),Fig. 4c (axis 0-60 %),L1-L7 agree with the values printed in Fig. 4b within 0.3 percentage points
+bending MOE,B_QB,L3,15.34,GPa,2.21,+/-0.10 GPa,DIGITIZED_ESTIMATE,"Fig. 5f (axis 0-32 GPa, ticks every 8)",error bar meaning (SD?) not stated in the text
+bending MOE,B_HB,L3,15.11,GPa,1.66,+/-0.10 GPa,DIGITIZED_ESTIMATE,"Fig. 5f (axis 0-32 GPa, ticks every 8)",error bar meaning (SD?) not stated in the text
+air-dry density,-,L3,730.4,kg/m3,48.5,+/-5 kg/m3,DIGITIZED_ESTIMATE,"Fig. 4a (axis in g/cm3, ticks 0.60-1.05; converted x1000)",likely rounded to 0.01 g/cm3 in the source plot
+vascular-bundle area fraction,-,L3,0.363,fraction,not extracted (inset images overlap caps),+/-0.003,DIGITIZED_ESTIMATE (printed in Fig. 4b: 36.4%),Fig. 4c (axis 0-60 %),L1-L7 agree with the values printed in Fig. 4b within 0.3 percentage points
+bending MOE,B_QB,L4,12.12,GPa,3.32,+/-0.10 GPa,DIGITIZED_ESTIMATE,"Fig. 5f (axis 0-32 GPa, ticks every 8)",error bar meaning (SD?) not stated in the text
+bending MOE,B_HB,L4,11.46,GPa,1.49,+/-0.10 GPa,DIGITIZED_ESTIMATE,"Fig. 5f (axis 0-32 GPa, ticks every 8)",error bar meaning (SD?) not stated in the text
+air-dry density,-,L4,709.6,kg/m3,39.2,+/-5 kg/m3,DIGITIZED_ESTIMATE,"Fig. 4a (axis in g/cm3, ticks 0.60-1.05; converted x1000)",likely rounded to 0.01 g/cm3 in the source plot
+vascular-bundle area fraction,-,L4,0.328,fraction,not extracted (inset images overlap caps),+/-0.003,DIGITIZED_ESTIMATE (printed in Fig. 4b: 33.1%),Fig. 4c (axis 0-60 %),L1-L7 agree with the values printed in Fig. 4b within 0.3 percentage points
+bending MOE,B_QB,L5,10.8,GPa,2.27,+/-0.10 GPa,DIGITIZED_ESTIMATE,"Fig. 5f (axis 0-32 GPa, ticks every 8)",error bar meaning (SD?) not stated in the text
+bending MOE,B_HB,L5,9.02,GPa,1.05,+/-0.10 GPa,DIGITIZED_ESTIMATE,"Fig. 5f (axis 0-32 GPa, ticks every 8)",error bar meaning (SD?) not stated in the text
+air-dry density,-,L5,690.0,kg/m3,49.6,+/-5 kg/m3,DIGITIZED_ESTIMATE,"Fig. 4a (axis in g/cm3, ticks 0.60-1.05; converted x1000)",likely rounded to 0.01 g/cm3 in the source plot
+vascular-bundle area fraction,-,L5,0.2784,fraction,not extracted (inset images overlap caps),+/-0.003,DIGITIZED_ESTIMATE (printed in Fig. 4b: 28.1%),Fig. 4c (axis 0-60 %),L1-L7 agree with the values printed in Fig. 4b within 0.3 percentage points
+bending MOE,B_QB,L6,6.59,GPa,1.16,+/-0.10 GPa,DIGITIZED_ESTIMATE,"Fig. 5f (axis 0-32 GPa, ticks every 8)",error bar meaning (SD?) not stated in the text
+bending MOE,B_HB,L6,6.7,GPa,1.49,+/-0.10 GPa,DIGITIZED_ESTIMATE,"Fig. 5f (axis 0-32 GPa, ticks every 8)",error bar meaning (SD?) not stated in the text
+air-dry density,-,L6,679.6,kg/m3,60.0,+/-5 kg/m3,DIGITIZED_ESTIMATE,"Fig. 4a (axis in g/cm3, ticks 0.60-1.05; converted x1000)",likely rounded to 0.01 g/cm3 in the source plot
+vascular-bundle area fraction,-,L6,0.2726,fraction,not extracted (inset images overlap caps),+/-0.003,DIGITIZED_ESTIMATE (printed in Fig. 4b: 27.3%),Fig. 4c (axis 0-60 %),L1-L7 agree with the values printed in Fig. 4b within 0.3 percentage points
+bending MOE,B_QB,L7,3.82,GPa,0.72,+/-0.10 GPa,DIGITIZED_ESTIMATE,"Fig. 5f (axis 0-32 GPa, ticks every 8)",error bar meaning (SD?) not stated in the text
+bending MOE,B_HB,L7,4.26,GPa,0.66,+/-0.10 GPa,DIGITIZED_ESTIMATE,"Fig. 5f (axis 0-32 GPa, ticks every 8)",error bar meaning (SD?) not stated in the text
+air-dry density,-,L7,739.6,kg/m3,58.8,+/-5 kg/m3,DIGITIZED_ESTIMATE,"Fig. 4a (axis in g/cm3, ticks 0.60-1.05; converted x1000)",likely rounded to 0.01 g/cm3 in the source plot
+vascular-bundle area fraction,-,L7,0.1821,fraction,not extracted (inset images overlap caps),+/-0.003,DIGITIZED_ESTIMATE (printed in Fig. 4b: 18.4%),Fig. 4c (axis 0-60 %),L1-L7 agree with the values printed in Fig. 4b within 0.3 percentage points
+bending MOE,B_QB,LZ,10.57,GPa,0.78,+/-0.10 GPa,DIGITIZED_ESTIMATE,"Fig. 5f (axis 0-32 GPa, ticks every 8)",error bar meaning (SD?) not stated in the text
+bending MOE,B_HB,LZ,9.58,GPa,2.44,+/-0.10 GPa,DIGITIZED_ESTIMATE,"Fig. 5f (axis 0-32 GPa, ticks every 8)",error bar meaning (SD?) not stated in the text
+air-dry density,-,LZ,718.8,kg/m3,38.1,+/-5 kg/m3,DIGITIZED_ESTIMATE,"Fig. 4a (axis in g/cm3, ticks 0.60-1.05; converted x1000)",likely rounded to 0.01 g/cm3 in the source plot
+vascular-bundle area fraction,-,LZ,0.3193,fraction,not extracted (inset images overlap caps),+/-0.003,DIGITIZED_ESTIMATE,Fig. 4c (axis 0-60 %),LZ = whole strip; no printed value

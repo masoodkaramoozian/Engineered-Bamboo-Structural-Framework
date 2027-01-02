@@ -1,6 +1,6 @@
 """buckling_specimens.py -- per-specimen version of the S-B comparison of buckling_validation.py (Hong et al. 2021, 14 columns).
 Uses each column's own measured modulus and the prism strength (59.63 MPa); phi = 0.85, K = 1.0; nothing is fitted.
-Data: data/hong2021_per_specimen.csv (read with an automated reader from Table 1 of the paper; the group means agree with the group means used elsewhere).
+Data: data/hong2021_per_specimen.csv (Table 1 of the paper; all 14 Pmax and E values compared with the author-manuscript PDF, no discrepancy; group means agree with those used elsewhere).
 Writes results/buckling_specimens.json."""
 import csv, json, os
 import buckling_validation as bv

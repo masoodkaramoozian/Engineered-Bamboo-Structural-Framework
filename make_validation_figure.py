@@ -32,7 +32,7 @@ for lab, col, mk, sel in (("Tang et al. 2019, single bolt (n = 42)", C1, "o", [r
                           ("Wang et al. 2022, perpendicular (n = 9 groups)", C2, "^", [r for r in k if r["source"].startswith("Wang")])):
     cc.scatter([float(r["meas_kN"]) for r in sel], [float(r["pred_kN"]) for r in sel], s=12, c=col, marker=mk, label=lab)
 emb = [r for r in k if r["source"] == "Tang 2019"]
-cc.scatter([float(r["meas_kN"]) for r in emb], [float(r["F_emb_kN"]) for r in emb], s=10, facecolors="none", edgecolors="#555", linewidths=0.5, label="Eq. (10) alone (Tang, n = 63)")
+cc.scatter([float(r["meas_kN"]) for r in emb], [float(r["F_emb_kN"]) for r in emb], s=10, facecolors="none", edgecolors="#555", linewidths=0.5, label="Eq. (S2) alone (Tang, n = 63)")
 l = np.array([5, 70]); cc.plot(l, l, color=INK, lw=0.8); cc.plot(l, 0.5 * l, color=MUTED, lw=0.6, ls="--"); cc.plot(l, 2 * l, color=MUTED, lw=0.6, ls="--")
 cc.set_xscale("log"); cc.set_yscale("log"); cc.set_xlim(8, 60); cc.set_ylim(1.5, 60); cc.set_xlabel("Measured capacity (kN)"); cc.set_ylabel("Predicted capacity (kN)")
 cc.legend(loc="upper left", fontsize=6.2)
